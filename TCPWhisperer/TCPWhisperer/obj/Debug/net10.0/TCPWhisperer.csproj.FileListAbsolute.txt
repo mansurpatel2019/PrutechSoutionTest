@@ -1,0 +1,14 @@
+D:\Coding\TCPWhisperer\TCPWhisperer\bin\Debug\net10.0\TCPWhisperer.exe
+D:\Coding\TCPWhisperer\TCPWhisperer\bin\Debug\net10.0\TCPWhisperer.deps.json
+D:\Coding\TCPWhisperer\TCPWhisperer\bin\Debug\net10.0\TCPWhisperer.runtimeconfig.json
+D:\Coding\TCPWhisperer\TCPWhisperer\bin\Debug\net10.0\TCPWhisperer.dll
+D:\Coding\TCPWhisperer\TCPWhisperer\bin\Debug\net10.0\TCPWhisperer.pdb
+D:\Coding\TCPWhisperer\TCPWhisperer\obj\Debug\net10.0\TCPWhisperer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Coding\TCPWhisperer\TCPWhisperer\obj\Debug\net10.0\TCPWhisperer.AssemblyInfoInputs.cache
+D:\Coding\TCPWhisperer\TCPWhisperer\obj\Debug\net10.0\TCPWhisperer.AssemblyInfo.cs
+D:\Coding\TCPWhisperer\TCPWhisperer\obj\Debug\net10.0\TCPWhisperer.csproj.CoreCompileInputs.cache
+D:\Coding\TCPWhisperer\TCPWhisperer\obj\Debug\net10.0\TCPWhisperer.dll
+D:\Coding\TCPWhisperer\TCPWhisperer\obj\Debug\net10.0\refint\TCPWhisperer.dll
+D:\Coding\TCPWhisperer\TCPWhisperer\obj\Debug\net10.0\TCPWhisperer.pdb
+D:\Coding\TCPWhisperer\TCPWhisperer\obj\Debug\net10.0\TCPWhisperer.genruntimeconfig.cache
+D:\Coding\TCPWhisperer\TCPWhisperer\obj\Debug\net10.0\ref\TCPWhisperer.dll
