@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Coding\\Hackerrank Product Manager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|d:\\coding\\hackerrank product manager\\hackerrank product manager\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|solutionrelative:hackerrank product manager\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|d:\\coding\\hackerrank product manager\\hackerrank product manager\\service\\productcollectionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|solutionrelative:hackerrank product manager\\service\\productcollectionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|d:\\coding\\hackerrank product manager\\hackerrank product manager\\data\\productcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|solutionrelative:hackerrank product manager\\data\\productcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|d:\\coding\\hackerrank product manager\\hackerrank product manager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|solutionrelative:hackerrank product manager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|d:\\coding\\hackerrank product manager\\hackerrank product manager\\model\\productitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|solutionrelative:hackerrank product manager\\model\\productitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|d:\\coding\\hackerrank product manager\\hackerrank product manager\\responseresult\\productresponseresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|solutionrelative:hackerrank product manager\\responseresult\\productresponseresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|d:\\coding\\hackerrank product manager\\hackerrank product manager\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|solutionrelative:hackerrank product manager\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|d:\\coding\\hackerrank product manager\\hackerrank product manager\\hackerrank product manager.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4EF8E31A-B91C-4DEB-94BF-5C85B34AEFE2}|Hackerrank Product Manager\\Hackerrank Product Manager.csproj|solutionrelative:hackerrank product manager\\hackerrank product manager.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\Program.cs",
+              "RelativeDocumentMoniker": "Hackerrank Product Manager\\Program.cs",
+              "ToolTip": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\Program.cs",
+              "RelativeToolTip": "Hackerrank Product Manager\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:57:25.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductCollectionService.cs",
+              "DocumentMoniker": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\Service\\ProductCollectionService.cs",
+              "RelativeDocumentMoniker": "Hackerrank Product Manager\\Service\\ProductCollectionService.cs",
+              "ToolTip": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\Service\\ProductCollectionService.cs",
+              "RelativeToolTip": "Hackerrank Product Manager\\Service\\ProductCollectionService.cs",
+              "ViewState": "AgIAAA4AAADgzMzMzMw3wB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:20:40.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductContext.cs",
+              "DocumentMoniker": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\Data\\ProductContext.cs",
+              "RelativeDocumentMoniker": "Hackerrank Product Manager\\Data\\ProductContext.cs",
+              "ToolTip": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\Data\\ProductContext.cs",
+              "RelativeToolTip": "Hackerrank Product Manager\\Data\\ProductContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:18:30.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Hackerrank Product Manager\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Hackerrank Product Manager\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:07:26.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductItem.cs",
+              "DocumentMoniker": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\Model\\ProductItem.cs",
+              "RelativeDocumentMoniker": "Hackerrank Product Manager\\Model\\ProductItem.cs",
+              "ToolTip": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\Model\\ProductItem.cs",
+              "RelativeToolTip": "Hackerrank Product Manager\\Model\\ProductItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:17:12.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductResponseResult.cs",
+              "DocumentMoniker": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\ResponseResult\\ProductResponseResult.cs",
+              "RelativeDocumentMoniker": "Hackerrank Product Manager\\ResponseResult\\ProductResponseResult.cs",
+              "ToolTip": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\ResponseResult\\ProductResponseResult.cs",
+              "RelativeToolTip": "Hackerrank Product Manager\\ResponseResult\\ProductResponseResult.cs",
+              "ViewState": "AgIAABEAAACAZmZmZmYewCcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:16:12.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Hackerrank Product Manager",
+              "DocumentMoniker": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\Hackerrank Product Manager.csproj",
+              "RelativeDocumentMoniker": "Hackerrank Product Manager\\Hackerrank Product Manager.csproj",
+              "ToolTip": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\Hackerrank Product Manager.csproj",
+              "RelativeToolTip": "Hackerrank Product Manager\\Hackerrank Product Manager.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-12T19:09:47.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Hackerrank Product Manager\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\Coding\\Hackerrank Product Manager\\Hackerrank Product Manager\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Hackerrank Product Manager\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAQAAAAAMzMzMzMLwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:06:27.748Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
